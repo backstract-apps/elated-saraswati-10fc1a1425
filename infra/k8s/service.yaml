@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: elated-saraswati-10fc1a1425-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: elated-saraswati-10fc1a1425
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
